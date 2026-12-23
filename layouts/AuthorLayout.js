@@ -80,8 +80,8 @@ export default function AuthorLayout({ frontMatter }) {
               <p key={text}>{text}</p>
             ))}
             <p>
-              I strive to be a subject matter expert and a professional in this field, and to use
-              data and history to take a better,{' '}
+              I strive to build AI systems that are reliable, well-evaluated, and genuinely useful —
+              not just impressive in demos. The goal is always{' '}
               <RoughNotation
                 type="highlight"
                 show={true}
@@ -90,7 +90,7 @@ export default function AuthorLayout({ frontMatter }) {
                 animationDelay={1000}
                 animationDuration={3000}
               >
-                <span className="text-black dark:text-white">data-driven look into the future</span>
+                <span className="text-black dark:text-white">production, not proof of concept</span>
               </RoughNotation>
               .
             </p>

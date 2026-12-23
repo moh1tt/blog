@@ -85,26 +85,26 @@ export default function Home({ posts }) {
               </span>
             </h1>
             <h2 className="pt-5 text-lg text-gray-600 dark:text-gray-300">
-              Welcome to my corner of the internet, where I write about data, finance, and
-              forecasting, and keep a library of the resources that shaped how I think about them.
+              Welcome to my corner of the internet, where I write about building with LLMs —
+              fine-tuning, inference, evals, RAG, and the systems that make AI work in production.
             </h2>
             <p className="pt-5 text-lg text-gray-600 dark:text-gray-300">
-              I started out as a Software Developer at S&P Global, became a Data Scientist, and have
-              been drifting deeper into finance, economics, deep learning and mathematics ever
-              since. What keeps me hooked is forecasting: the idea that a careful look at the past
-              can give you a glimpse of the future.
+              I started as a Software Developer at S&P Global, moved into data science, and have
+              been going deeper into AI engineering ever since. Right now I'm deep in the LLM stack:
+              fine-tuning models with LoRA, running evals, building RAG pipelines, wiring up MCP
+              servers, and thinking through APIs, microservices, and system design for AI at scale.
             </p>
             <p className="pt-5 text-lg text-gray-600 dark:text-gray-300">
-              Whether you're a fellow quant enthusiast, just curious, or starting out (like I was),
-              follow along as I write through market perception, expected payoffs, and turbulent
-              volatility. Start with one of the posts below, or catch more of my writing on{' '}
+              Whether you're building your first LLM-powered app, thinking about inference at scale,
+              or just trying to make sense of how it all fits together — follow along. Start with
+              one of the posts below, or catch more of my writing on{' '}
               <Link
                 href="https://medium.com/@moh1tt"
                 className="text-primary-500 hover:text-primary-600"
               >
                 Medium
               </Link>
-              !
+              .
             </p>
             <p className="pt-5 text-lg text-gray-600 dark:text-gray-300">
               <RoughNotation
@@ -116,12 +116,12 @@ export default function Home({ posts }) {
                 animationDuration={2500}
                 strokeWidth={1}
               >
-                This site is a collection of my thoughts, projects, resources, and everything I'm
-                currently working on, the things I build and can't stop chasing.
+                This site is a collection of my thoughts, projects, and experiments — the things I
+                build and can't stop chasing.
               </RoughNotation>
               <div className="mt-8 text-gray-600 dark:text-gray-300">
                 Thank you for stopping by. Whether it's collaboration, feedback, or an opportunity
-                in data and finance, feel free to{' '}
+                in AI engineering, feel free to{' '}
                 <Link href="/contact" className="text-primary-500 hover:text-primary-600">
                   reach out
                 </Link>

@@ -1,0 +1,67 @@
+---
+title: If an LLM predicts the next token, why does it answer my question?
+date: '12-23-2026'
+tags: [AI, Machine-Learning, LLM, Deep-Learning]
+draft: false
+summary: 'My notes on how a model trained purely to predict the next token learns to answer questions, hold a conversation, and stay honest — covering pretraining, tokenization, supervised fine-tuning, and reinforcement learning.'
+---
+
+About an hour into watching Andrej Karpathy's [Deep Dive into LLMs](https://www.youtube.com/watch?v=7xTGNNLPyMI), there's a demo I keep coming back to. A base language model gets asked a simple question.
+
+_Why is the sky blue?_
+
+It's placed at the end of a sample conversation. The model explains why the sky looks blue — then writes the human's next question too. Remove the conversation, leave just the question, and the model generates more questions instead.
+
+If I were writing a science quiz, a list of questions would be a perfectly good continuation. When I open ChatGPT, I expect an answer.
+
+So where does the model learn the difference?
+
+## The next token is already on the page
+
+It starts with the web. The FineWeb team took 96 snapshots from Common Crawl, extracted text from web pages, filtered out low-quality material and removed duplicates. They ended up with 15 trillion tokens.
+
+What's a token? Take a five-word question: _Why is the sky blue?_ That's 20 bytes in UTF-8. A byte pair encoding tokenizer groups frequently occurring byte sequences into chunks — each one gets an integer ID. A word might map to one ID or several.
+
+The clever part of pretraining is that the same document gives you both the inputs and the labels.
+
+```python
+# Given a sequence of token IDs from a document
+inputs  = token_ids[:-1]
+targets = token_ids[1:]
+```
+
+That one-position shift is the whole trick. At each position, a transformer uses the tokens so far to predict what comes next. The less probability it assigns to the actual next token, the larger the penalty. Training adjusts weights to reduce that penalty, over and over, across trillions of tokens.
+
+What follows the question mark? On a quiz page, it might be the next question. On a physics forum, it might be an explanation. The model learns from both — it has no reason to prefer one.
+
+## Whose turn is it?
+
+At inference time, the model gets a prompt, generates a token, adds it to the context, and repeats. Its weights stay fixed. That means you can change what the model does just by changing what you put above the question — which is exactly what that demo showed.
+
+What if you want it to always play the assistant? That's where post-training comes in.
+
+During supervised fine-tuning (SFT), the model practices predicting assistant replies in example conversations. Special tokens mark who's speaking and where messages end. When the model generates the end marker, the app stops and waits. Good training data can also teach it to ask for clarification or admit uncertainty.
+
+That last one reframed hallucinations for me. Imagine a person writing sample biographies. They can look up every unfamiliar name before writing. The model sees the polished answer — it never sees the moment the writer thought, _I have no idea who this is. I should check._ So the model learns to write a convincing biography and still invents the details. That's why examples where the assistant says it's unsure, or looks something up, actually matter.
+
+## What changes when the model gets to practice?
+
+A textbook analogy made reinforcement learning click for me. I can follow a worked solution and still get stuck on the first exercise. Reading isn't the same as doing.
+
+With reinforcement learning (RL), the model tries different solutions. For math problems, the final answer is verifiable — reward a correct result, make that approach more likely. Training can find paths that work even when no example ever showed the exact steps.
+
+Now try writing an answer key for a joke.
+
+For subjective outputs, you need human judgment. People rank several versions. Those rankings train a reward model to predict human preferences, and its scores guide the assistant's training — that's reinforcement learning from human feedback (RLHF), the approach used in InstructGPT.
+
+If I'm writing a joke, I want to know which version made people laugh. If I'm reading a biography, I still want to know where the dates came from.
+
+## Back to the sky
+
+The base model could already explain why the sky is blue. I'd spent a lot of time wondering how it learned enough physics for that. I'd never thought to wonder how it learned to leave the next question to me.
+
+Now I'm curious about the other side of that exchange. When should an AI agent act on its own, and when should it ask?
+
+In 2027, I'll explore that question by building agentic systems and digging deeper into how LLMs work. I'll experiment with fine-tuning using LoRA and share what I learn along the way.
+
+Follow along. If you'd like to collaborate, get in touch and tell me what you're building.

@@ -1,47 +1,42 @@
 ---
 name: Mohit Appari
 avatar: /static/images/Profile.jpg
-occupation: Data Scientist
+occupation: AI Engineer & Software Developer
 company: APD State of Florida
 email: mohitt.appari@gmail.com
 twitter: https://twitter.com/moh1tt
 linkedin: https://www.linkedin.com/in/moh1tt/
 github: https://github.com/moh1tt
 text1: >-
-  Hello! I'm a Data Scientist with 5 years of experience working across software development, AI,
-  and machine learning. I have a keen interest in, and a real passion for, mathematics, finance,
-  econometrics, and forecasting. Time series and forecasting really fascinate me. They make me
-  wonder how the future could be predicted, and how useful that is across so many areas and
-  research.
+  I'm an AI Engineer and Software Developer focused on the full LLM stack — fine-tuning,
+  inference, evals, RAG pipelines, MCP, and the APIs and systems that bring models into
+  production reliably.
 text2: >-
-  After a couple of internships, I started my full-time software development career at S&P Global
-  in 2022. What started as an internship quickly turned into a full-time role leading a team of
-  five, mentoring, and building the next-gen workflow automation data pipeline in native Python.
+  I started my software career at S&P Global in 2022, where an internship turned into a
+  full-time role leading a team of five — building the next-gen workflow automation data
+  pipeline in native Python, mentoring engineers, and shipping production systems.
 text3: >-
-  My passion for machine learning goes back to my undergrad days in computer science, which led me
-  to pursue a master's in data science at Florida State University (2023-2025). I had a wonderful
-  time learning, researching, and building. I worked as a research assistant under a chemistry
-  professor, researching and implementing generative AI and open-source models on HPC clusters to
-  synthesize molecular models and study stability for batteries.
+  My interest in AI goes back to undergrad CS, which led me to a master's in data science at
+  Florida State University (2023–2025). During my research assistantship, I implemented
+  generative AI and open-source models on HPC clusters to synthesize molecular models and
+  study battery stability — my first real taste of working with large models at the systems
+  level.
 text4: >-
-  I then joined the Agency for Persons with Disabilities (State of Florida) as a research
-  statistics consultant (data scientist) in the agency's data unit, working with large-scale
-  consumer and client data: providers, services, budget allocations, Medicaid, cost analysis, rate
-  optimization, and a whole bunch of statistical analysis about our consumers!
+  I then joined the Agency for Persons with Disabilities (State of Florida) as a data
+  scientist, working with large-scale administrative data: Medicaid, budget allocations,
+  provider analytics, rate optimization, and statistical analysis. Fast pipelines,
+  production-grade Python, and making data legible to decision-makers.
 text5: >-
-  Through all these years, I slowly grew a passion for financial markets: the mathematics behind
-  breakthrough models like Black-Scholes, CAPM, and ARIMA, the theory and intuition behind the
-  options market, and quantitative analysis and research in general, which is now something I'm
-  eagerly pursuing.
+  Over time, my focus shifted toward AI engineering. I started fine-tuning language models,
+  building evaluation frameworks, designing RAG pipelines, and thinking seriously about how
+  LLM-powered systems are architected — not just the models, but the infrastructure around
+  them: APIs, microservices, observability, and system design for AI at scale.
 text6: >-
-  My current day-to-day is a juggle between work and a personal quest for knowledge. Work involves
-  writing and maintaining scripts and automations, modernizing legacy thinking and systems at the
-  state, and handling data efficiently at speed. I use SPSS, Python, and SQL for most of my
-  workflow. I run analysis and research behind every question that comes across the agency, whether
-  it's about numbers, finances, or anything else, and use data to give management the key insights
-  to answer those questions and take better actions. That's also the reason forecasting became
-  such a keen interest of mine.
+  Today, the LLM stack is what I think about and build in. That means fine-tuning with LoRA,
+  running structured evals, building RAG systems, wiring up MCP servers, and designing
+  services that make AI reliable beyond the demo. System design for AI is where classical
+  software engineering and ML intersect — and that's exactly where I want to be.
 text7: >-
-  I'm constantly learning, solving puzzles (trader math, LeetCode, quick math, Wordle), and
-  studying economics, finance, and forecasting in general.
+  I'm constantly learning and building: reading papers, shipping experiments, and figuring out
+  what actually works in production versus what only works in benchmarks.
 ---
